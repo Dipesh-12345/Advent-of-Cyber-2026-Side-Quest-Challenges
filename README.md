@@ -14,7 +14,7 @@ This repository contains the flags and answers collected from the **TryHackMe Ad
 | SQ6 | The Matryoshka | ✅ Flags Collected |
 | SQ7 | Peak404 | ✅ Flags Collected |
 
----
+
 
 ## 🎮 SQ1: The Unwinnable Game
 
@@ -24,14 +24,14 @@ This repository contains the flags and answers collected from the **TryHackMe Ad
 4. `THM{same_recipe_every_time}`
 5. `THM{the_yeti_trusted_too_soon}`
 
----
+
 
 ## 🎟️ SQ2: Box Office
 
 1. `BCA-BGHCD`
 2. No answer needed
 
----
+
 
 ## 🏥 SQ3: Doctors Orders
 
@@ -39,19 +39,18 @@ This repository contains the flags and answers collected from the **TryHackMe Ad
 2. `THM{th1s_institut1on_run5_sh3lls}`
 3. `THM{d4shing_thr0ugh_th3_sh3ll}`
 
----
+
 
 ## 📦 SQ4: Hand-Me-Down
 
 *Flags and answers have not been added yet.*
 
----
+
 
 ## 🌙 SQ5: Silent Night
 
 1. `THM{Th3_N1ght_H@s_G0n3_S1l3nt_Th1s_TiMe_Ar0unD}`
 
----
 
 ## 🪆 SQ6: The Matryoshka
 
@@ -62,7 +61,7 @@ This repository contains the flags and answers collected from the **TryHackMe Ad
 5. `THM{root_in_a_box_is_not_root_on_the_mountain}`
 6. `THM{nothing_in_this_town_is_where_it_should_be}`
 
----
+
 
 ## 🏔️ SQ7: Peak404
 
@@ -74,18 +73,6 @@ This repository contains the flags and answers collected from the **TryHackMe Ad
 6. `THM{peak404_blue_rope_engineer_e38359c97d46}`
 7. `THM{peak404_twin_anchor_released_82f673c3aa20}`
 
----
 
-## 🛡️ About This Repository
 
-This repository documents the flags and answers collected while working through the **TryHackMe Advent of Cyber 2026 Side Quest Challenges**.
 
-It serves as a personal record of my cybersecurity learning and CTF practice.
-
----
-
-## ⚠️ Disclaimer
-
-This repository is intended for educational purposes and personal CTF documentation.
-
-All flags and answers are shared in the context of cybersecurity learning.

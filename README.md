@@ -9,7 +9,7 @@ This repository contains the flags and answers collected from the **TryHackMe Ad
 | SQ1 | The Unwinnable Game | ✅ Flags Collected |
 | SQ2 | Box Office | ✅ Answers Recorded |
 | SQ3 | Doctors Orders | ✅ Flags Collected |
-| SQ4 | Hand-Me-Down | ⚪ Not Added |
+| SQ4 | Hand-Me-Down | ✅ Flags Collected  |
 | SQ5 | Silent Night | ✅ Flag Collected |
 | SQ6 | The Matryoshka | ✅ Flags Collected |
 | SQ7 | Peak404 | ✅ Flags Collected |
@@ -42,10 +42,8 @@ This repository contains the flags and answers collected from the **TryHackMe Ad
 
 
 ## 📦 SQ4: Hand-Me-Down
-
-*Flags and answers have not been added yet.*
-
-
+1. THM{cr4sh_dump5_n3v3r_f0rg3t}
+2.THM{4_d00r_k3pt_0p3n_f0r_y}
 
 ## 🌙 SQ5: Silent Night
 
@@ -72,6 +70,33 @@ This repository contains the flags and answers collected from the **TryHackMe Ad
 5. `THM{peak404_red_rope_engineer_cb5df9b32072}`
 6. `THM{peak404_blue_rope_engineer_e38359c97d46}`
 7. `THM{peak404_twin_anchor_released_82f673c3aa20}`
+
+SQ8: The Stream
+THM{t4t2t_pr0mpt_1nj3ct10n_1n_th3_p1p3l1n3}
+THM{tspo0_d3pl0y_h1st0ry_n3v3r_l13s}
+THM{o845z_m4sk1ng_1s_n0t_3ncrypt10n}
+THM{d2c4n_cr0ss_cl0ud_tru5t_dr1ft}
+THM{6sycu_ss3c_k3y_r3c0v3r3d_t0wn_fr33}
+
+SQ9: Dashing Through the CAN-mas
+THM{ch41n3d_pr1m1t1v3s_b34t_p0cs}
+THM{c0nt3nt_typ3_waf_byp4ss3d}
+THM{d14g_m0dul3_pwn3d_g4t3w4y}
+
+SQ10: The Scaling of Mt. Ransummit
+THM{th3_str34ms_publ1c_f4c3_7cb4a743}
+THM{m1dn1ght_d4ta_bus_br0ker_e5f80679}
+THM{d4ta_bus_t1m3r_r00t_246601b9}
+THM{rbcd_s4u_creek_fs_e9c100ed}
+THM{ch1ld_ntds_dump_cr33k_dc_6f7b43e4}
+THM{3xtras1ds_1ntr4_f0r3st_eebcfb59}
+THM{adcffs_r0gue_c4_summ1t_ecfa01a7}
+THM{the_summit_is_yours_3c78b591}
+
+
+
+
+
 
 
 
